@@ -1,50 +1,50 @@
-104.16.228.77:443#US 🇺🇸 | 速度18.77MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-172.67.76.228:443#US 🇺🇸 | 速度20.53MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-162.159.152.225:443#US-c7b8710 | 速度21.4MB/s | 机房IAD | US | AS13335 Cloudflare, Inc.
-104.17.145.10:443#CF筛选 | 5.4ms | 丢包0% | 速度17.85MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-172.64.48.75:443#CF筛选 | 5.4ms | 丢包0% | 速度21.06MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-104.25.186.147:443#CF筛选 | 5.5ms | 丢包0% | 速度21.01MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-172.64.151.174:443#SG 🇸🇬 | 速度23.12MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-162.159.234.175:443#US 🇺🇸 | 速度13.04MB/s | 机房IAD | US/Newark | AS13335 Cloudflare, Inc.
-104.18.85.112:443#US-SJC | 速度22.15MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-172.64.146.244:443#SG 🇸🇬 | 速度23.63MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-104.25.159.236:443#CF筛选 | 5.5ms | 丢包0% | 速度21.79MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-104.20.57.123:443#CF筛选 | 5.5ms | 丢包0% | 速度21.46MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-173.245.49.136:443#CF筛选 | 5.6ms | 丢包0% | 速度22.31MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-172.64.229.134:443#CF筛选 | 5.6ms | 丢包0% | 速度21.41MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-172.64.153.19:443#SG 🇸🇬 | 速度21.58MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-172.64.149.26:443#SG 🇸🇬 | 速度22.92MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-104.25.119.26:443#US 🇺🇸 | 速度22.08MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-172.64.32.7:443#US 🇺🇸 | 速度22.43MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-104.18.34.26:443#电信 | 速度19.69MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-172.66.216.253:443#CF筛选 | 5.6ms | 丢包0% | 速度23.17MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-172.64.52.93:443#JP 57ms 47.28MB/s | 速度20.53MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-172.64.48.145:443#SG 75ms 35.72MB/s | 速度23.42MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-104.27.44.209:443#US-a9a195 | 速度21.6MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-108.162.198.10:443#US-d35572 | 速度21.86MB/s | 机房IAD | US/Ashburn | AS13335 Cloudflare, Inc.
-104.24.170.184:443#CF筛选 | 5.6ms | 丢包0% | 速度22.12MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-172.64.48.33:443#CF筛选 | 5.6ms | 丢包0% | 速度23.15MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-104.21.89.30:443#wetest移动HKG | 速度20.79MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-104.20.38.215:443#CF筛选 | 5.6ms | 丢包0% | 速度20.55MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-188.114.98.122:443#CF筛选 | 5.6ms | 丢包0% | 速度21.35MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-104.17.131.178:443#CF筛选 | 5.6ms | 丢包0% | 速度23.6MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-104.24.69.89:443#CF筛选 | 5.6ms | 丢包0% | 速度22.56MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-104.19.225.127:443#CF筛选 | 5.6ms | 丢包0% | 速度21.42MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-162.159.24.13:443#CF筛选 | 5.6ms | 丢包0% | 速度23.08MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-104.18.162.215:443#洛杉矶-189ms-13.89MB/s | 速度21.85MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-104.21.233.94:443#辣子鸡优选 | 老挝 LA | 104.21.233.94:443 | 速度21.5MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-104.17.170.250:443#辣子鸡优选 | 老挝 LA | 104.17.170.250:443 | 速度22.93MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-172.65.167.40:443#CF筛选 | 5.7ms | 丢包0% | 域名可达(无速度数据) | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-104.20.6.69:443#CF筛选 | 5.7ms | 丢包0% | 速度23.52MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-172.66.198.128:443#CF筛选 | 5.7ms | 丢包0% | 速度19.6MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-172.64.155.52:443#SG 🇸🇬 | 速度21.95MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-173.245.49.113:443#US 🇺🇸 | 速度20.76MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-104.21.79.210:443#US 🇺🇸 | 速度21.71MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-104.21.25.172:443#wetest移动SEA | 速度19.65MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-172.64.234.111:443#US 159.65ms 6.83MB/s | 速度22.25MB/s | 机房IAD | US | AS13335 Cloudflare, Inc.
-104.16.144.245:2087#CF筛选 | 5.7ms | 丢包0% | 速度22.88MB/s | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-108.162.198.55:443#JP 52ms 68.89MB/s | 速度23.83MB/s | 机房IAD | US/Ashburn | AS13335 Cloudflare, Inc.
-172.65.206.191:443#CF筛选 | 5.9ms | 丢包0% | 域名可达(无速度数据) | 机房CDG | CA/Toronto | AS13335 Cloudflare, Inc.
-172.65.52.134:443#CF筛选 | 6.1ms | 丢包0% | 域名可达(无速度数据) | 机房IAD | 原生 | CA/Toronto | AS13335 Cloudflare, Inc.
-172.65.187.143:443#CF筛选 | 6.2ms | 丢包0% | 域名可达(无速度数据) | 机房IAD | CA/Toronto | AS13335 Cloudflare, Inc.
-172.65.217.154:443#CF筛选 | 6.4ms | 丢包0% | 域名可达(无速度数据) | 机房CDG | CA/Toronto | AS13335 Cloudflare, Inc.
+172.64.82.143:443#CF筛选 | 6.0ms | 丢包0% | 速度18.85MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+172.65.229.60:443#CF筛选 | 6.1ms | 丢包0% | 域名可达(无速度数据) | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+172.65.42.58:443#CF筛选 | 6.1ms | 丢包0% | 域名可达(无速度数据) | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+173.245.58.69:443#CF筛选 | 6.1ms | 丢包0% | 速度19.91MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+162.159.1.182:443#CF筛选 | 6.1ms | 丢包0% | 速度18.63MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+172.64.74.157:443#CF筛选 | 6.1ms | 丢包0% | 速度19.77MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+172.64.149.62:443#CF筛选 | 6.1ms | 丢包0% | 速度21.25MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+104.18.40.152:443#US 🇺🇸 | 速度19.43MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+162.159.0.9:443#US 🇺🇸 | 速度19.47MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+162.159.60.46:443#US 🇺🇸 | 速度19.75MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+162.159.194.186:443#US 🇺🇸 | 速度20.72MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+172.64.229.0:8443#CF筛选 | 6.1ms | 丢包0% | 速度20.02MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+198.41.193.25:443#CF筛选 | 6.1ms | 丢包0% | 速度19.71MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+104.19.154.91:443#CF筛选 | 6.1ms | 丢包0% | 速度19.93MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+104.27.37.121:443#CF筛选 | 6.1ms | 丢包0% | 速度19.66MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+172.64.88.235:443#CF筛选 | 6.1ms | 丢包0% | 速度20.39MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+172.64.52.211:443#CF筛选 | 6.1ms | 丢包0% | 速度20.2MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+172.64.76.65:443#CF筛选 | 6.1ms | 丢包0% | 速度19.59MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+190.93.244.182:443#CF筛选 | 6.1ms | 丢包0% | 速度20.63MB/s | 机房MSP | CR/Pozos | AS13335 Cloudflare, Inc.
+104.25.1.236:443#CF筛选 | 6.1ms | 丢包0% | 速度19.45MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+172.67.237.228:443#CF筛选 | 6.1ms | 丢包0% | 速度20.0MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+190.93.247.183:443#CF筛选 | 6.1ms | 丢包0% | 速度19.54MB/s | 机房MSP | 原生 | CR/Pozos | AS13335 Cloudflare, Inc.
+104.16.77.181:443#CF筛选 | 6.1ms | 丢包0% | 速度19.49MB/s | 机房MSP | 原生 | CA/Toronto | AS13335 Cloudflare, Inc.
+104.24.211.1:443#CF筛选 | 6.1ms | 丢包0% | 速度19.34MB/s | 机房MSP | 原生 | CA/Toronto | AS13335 Cloudflare, Inc.
+172.65.246.126:443#CF筛选 | 6.2ms | 丢包0% | 域名可达(无速度数据) | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+172.65.50.186:443#CF筛选 | 6.2ms | 丢包0% | 域名可达(无速度数据) | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+172.65.57.232:443#CF筛选 | 6.2ms | 丢包0% | 域名可达(无速度数据) | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+173.245.59.135:443#CF筛选 | 6.2ms | 丢包0% | 速度19.55MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+108.162.193.219:443#CF筛选 | 6.2ms | 丢包0% | 速度19.61MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+188.114.97.182:443#CF筛选 | 6.2ms | 丢包0% | 速度19.91MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+188.114.96.211:443#CF筛选 | 6.2ms | 丢包0% | 速度19.26MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+188.114.96.19:443#CF筛选 | 6.2ms | 丢包0% | 速度18.63MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+162.159.26.137:443#CF筛选 | 6.2ms | 丢包0% | 速度19.51MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+162.159.11.116:443#CF筛选 | 6.2ms | 丢包0% | 速度20.81MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+172.64.67.174:443#CF筛选 | 6.2ms | 丢包0% | 速度20.0MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+172.64.229.161:443#CF筛选 | 6.2ms | 丢包0% | 速度19.17MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+172.64.229.39:443#CF筛选 | 6.2ms | 丢包0% | 速度20.83MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+172.64.145.232:443#SG 🇸🇬 | 速度19.24MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+104.18.40.111:443#SG 🇸🇬 | 速度20.06MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+104.17.97.236:443#US 🇺🇸 | 速度19.0MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+104.18.35.40:443#US 🇺🇸 | 速度18.94MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+104.18.40.76:443#US 🇺🇸 | 速度20.9MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+162.159.0.4:443#US 🇺🇸 | 速度17.94MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+162.159.0.6:443#US 🇺🇸 | 速度19.76MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+162.159.0.8:443#US 🇺🇸 | 速度19.92MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+172.66.137.142:443#CF筛选 | 6.2ms | 丢包0% | 速度21.07MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+108.162.198.234:443#CF筛选 | 6.2ms | 丢包0% | 速度18.99MB/s | 机房MSP | US/Ashburn | AS13335 Cloudflare, Inc.
+188.114.96.30:443#CF筛选 | 6.2ms | 丢包0% | 速度19.08MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+198.41.192.96:443#CF筛选 | 6.2ms | 丢包0% | 速度19.89MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+162.159.84.225:443#CF筛选 | 6.2ms | 丢包0% | 速度20.8MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
