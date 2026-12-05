@@ -1,1 +1,1 @@
-104.17.140.188:443#联通 | 速度19.5MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+104.17.149.203:443#联通 | 速度13.32MB/s | 机房LAX | US/Newark | AS13335 Cloudflare, Inc.
