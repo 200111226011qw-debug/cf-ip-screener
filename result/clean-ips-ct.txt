@@ -1,2 +1,1 @@
-104.18.33.144:443#电信 | 速度19.84MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
-104.18.42.218:443#电信 | 速度18.07MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+104.18.42.58:443#电信 | 速度12.86MB/s | 机房LAX | US/Newark | AS13335 Cloudflare, Inc.
