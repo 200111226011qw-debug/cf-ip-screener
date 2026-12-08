@@ -1,1 +1,4 @@
-104.18.42.58:443#电信 | 速度12.86MB/s | 机房LAX | US/Newark | AS13335 Cloudflare, Inc.
+104.18.33.170:443#wetest电信SIN | 速度20.95MB/s | 机房MSP | US/Newark | AS13335 Cloudflare, Inc.
+104.18.6.145:443#电信Default | 速度19.25MB/s | 机房MSP | US/Newark | AS13335 Cloudflare, Inc.
+162.159.36.2:443#电信Default | 速度20.22MB/s | 机房MSP | CA/Toronto | AS13335 Cloudflare, Inc.
+172.64.151.59:443#电信 | 速度18.38MB/s | 机房MSP | US/Newark | AS13335 Cloudflare, Inc.
