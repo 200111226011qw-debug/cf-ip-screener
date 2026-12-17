@@ -1,2 +1,2 @@
-104.16.253.200:443#移动 | 速度67.71MB/s | 机房IAD | US/Newark | AS13335 Cloudflare, Inc.
-172.64.157.180:443#移动 | 速度75.67MB/s | 机房IAD | US/Newark | AS13335 Cloudflare, Inc.
+104.17.28.138:443#wetest移动HKG | 速度13.2MB/s | 机房MSP | US/Newark | AS13335 Cloudflare, Inc.
+104.17.52.37:443#wetest移动HKG | 速度19.35MB/s | 机房MSP | US/Newark | AS13335 Cloudflare, Inc.
