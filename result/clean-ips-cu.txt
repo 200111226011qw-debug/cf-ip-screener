@@ -1,1 +1,3 @@
-198.41.209.190:443#联通Default | 速度11.68MB/s | 机房DFW | CA/Toronto | AS13335 Cloudflare, Inc.
+104.17.158.128:443#wetest联通SJC | 速度16.44MB/s | 机房SEA | US/Newark | AS13335 Cloudflare, Inc.
+162.159.134.143:443#联通Default | 速度16.59MB/s | 机房SEA | US | AS13335 Cloudflare, Inc.
+198.41.208.203:443#联通Default | 速度16.21MB/s | 机房SEA | CA/Toronto | AS13335 Cloudflare, Inc.

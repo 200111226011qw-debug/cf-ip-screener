@@ -1,2 +1,1 @@
-104.18.77.195:443#电信Default | 速度8.21MB/s | 机房DFW | US/Newark | AS13335 Cloudflare, Inc.
-172.64.154.80:443#电信 | 速度12.33MB/s | 机房DFW | US/Newark | AS13335 Cloudflare, Inc.
+104.17.77.251:443#电信Default | 速度16.71MB/s | 机房SEA | US/Newark | AS13335 Cloudflare, Inc.
