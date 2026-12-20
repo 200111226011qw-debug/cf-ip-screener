@@ -1,1 +1,1 @@
-104.17.158.200:443#联通 | 速度40.21MB/s | 机房IAD | US/Newark | AS13335 Cloudflare, Inc.
+104.17.134.43:443#联通 | 速度14.53MB/s | 机房PDX | US/Newark | AS13335 Cloudflare, Inc.
