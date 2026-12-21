@@ -1,1 +1,1 @@
-104.18.37.1:443#wetest电信SIN | 速度44.81MB/s | 机房IAD | US/Newark | AS13335 Cloudflare, Inc.
+172.64.152.109:443#电信 | 速度16.76MB/s | 机房PDX | US/Newark | AS13335 Cloudflare, Inc.
