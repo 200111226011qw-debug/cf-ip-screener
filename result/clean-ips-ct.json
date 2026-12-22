@@ -1,8 +1,8 @@
 [
   {
-    "ip": "172.64.151.218",
+    "ip": "172.64.149.57",
     "port": 443,
-    "avg_ms": 6.4,
+    "avg_ms": 6.6,
     "loss_rate": 0.0,
     "tls_ok": true,
     "tls_fp": "TLSv1.3|TLS_AES_256_GCM_SHA384",
@@ -12,8 +12,8 @@
     "isp": "ct",
     "native": false,
     "source": "https://raw.githubusercontent.com/vipmc838/cf_best_ip/main/cloudflare_bestip.txt",
-    "speed_mbps": 14.19,
-    "colo": "MSP",
+    "speed_mbps": 14.07,
+    "colo": "PDX",
     "speed_rounds_ok": 3,
     "speed_rounds_total": 3,
     "speed_rounds_measured": 3,
@@ -30,7 +30,7 @@
     },
     "score": 100,
     "status": "good",
-    "checked_at": "2026-12-21T22:57:18.246348+00:00",
+    "checked_at": "2026-12-22T21:21:53.454318+00:00",
     "flags": {
       "residential": false,
       "datacenter": true,
