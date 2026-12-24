@@ -1,1 +1,1 @@
-172.64.149.57:443#电信 | 速度14.07MB/s | 机房PDX | US/Newark | AS13335 Cloudflare, Inc.
+104.17.55.174:443#电信 | 速度13.97MB/s | 机房MSP | US/Newark | AS13335 Cloudflare, Inc.
