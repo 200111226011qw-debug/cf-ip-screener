@@ -1,12 +1,12 @@
 {
   "outbounds": [
     {
-      "tag": "CF-172.64.144.45:443",
+      "tag": "CF-141.148.187.195:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.64.144.45",
+            "address": "141.148.187.195",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -23,12 +23,34 @@
       }
     },
     {
-      "tag": "CF-141.101.121.212:443",
+      "tag": "CF-108.61.217.45:8443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "141.101.121.212",
+            "address": "108.61.217.45",
+            "port": 8443,
+            "password": "YOUR_PASSWORD",
+            "level": 1
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "allowInsecure": true
+        }
+      }
+    },
+    {
+      "tag": "CF-104.19.101.61:443",
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "104.19.101.61",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -45,12 +67,12 @@
       }
     },
     {
-      "tag": "CF-172.64.158.255:443",
+      "tag": "CF-172.64.229.252:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.64.158.255",
+            "address": "172.64.229.252",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -67,12 +89,12 @@
       }
     },
     {
-      "tag": "CF-190.93.246.100:443",
+      "tag": "CF-155.103.118.128:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "190.93.246.100",
+            "address": "155.103.118.128",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -89,12 +111,12 @@
       }
     },
     {
-      "tag": "CF-190.93.246.10:443",
+      "tag": "CF-190.93.247.160:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "190.93.246.10",
+            "address": "190.93.247.160",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -111,12 +133,12 @@
       }
     },
     {
-      "tag": "CF-172.64.176.148:443",
+      "tag": "CF-104.24.219.37:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.64.176.148",
+            "address": "104.24.219.37",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -133,12 +155,12 @@
       }
     },
     {
-      "tag": "CF-104.18.43.45:443",
+      "tag": "CF-104.18.42.209:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "104.18.43.45",
+            "address": "104.18.42.209",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -155,12 +177,12 @@
       }
     },
     {
-      "tag": "CF-172.64.41.147:443",
+      "tag": "CF-104.194.70.222:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.64.41.147",
+            "address": "104.194.70.222",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -177,12 +199,12 @@
       }
     },
     {
-      "tag": "CF-172.64.187.249:443",
+      "tag": "CF-141.101.122.73:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.64.187.249",
+            "address": "141.101.122.73",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -199,12 +221,12 @@
       }
     },
     {
-      "tag": "CF-172.64.185.170:443",
+      "tag": "CF-104.24.164.66:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.64.185.170",
+            "address": "104.24.164.66",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -221,12 +243,12 @@
       }
     },
     {
-      "tag": "CF-172.64.229.94:443",
+      "tag": "CF-104.16.180.216:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.64.229.94",
+            "address": "104.16.180.216",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -243,34 +265,12 @@
       }
     },
     {
-      "tag": "CF-8.35.211.133:2087",
+      "tag": "CF-172.67.64.124:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "8.35.211.133",
-            "port": 2087,
-            "password": "YOUR_PASSWORD",
-            "level": 1
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "www.cloudflare.com",
-          "allowInsecure": true
-        }
-      }
-    },
-    {
-      "tag": "CF-141.101.114.180:443",
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "141.101.114.180",
+            "address": "172.67.64.124",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -287,12 +287,12 @@
       }
     },
     {
-      "tag": "CF-104.27.195.157:443",
+      "tag": "CF-172.67.160.153:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "104.27.195.157",
+            "address": "172.67.160.153",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -309,12 +309,12 @@
       }
     },
     {
-      "tag": "CF-104.18.138.52:443",
+      "tag": "CF-104.18.32.157:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "104.18.138.52",
+            "address": "104.18.32.157",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -331,12 +331,12 @@
       }
     },
     {
-      "tag": "CF-104.25.48.202:443",
+      "tag": "CF-188.114.97.126:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "104.25.48.202",
+            "address": "188.114.97.126",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -353,12 +353,12 @@
       }
     },
     {
-      "tag": "CF-172.64.151.14:443",
+      "tag": "CF-104.19.237.82:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.64.151.14",
+            "address": "104.19.237.82",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -375,12 +375,12 @@
       }
     },
     {
-      "tag": "CF-172.65.165.131:443",
+      "tag": "CF-104.27.71.96:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.65.165.131",
+            "address": "104.27.71.96",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -397,12 +397,12 @@
       }
     },
     {
-      "tag": "CF-173.245.58.49:443",
+      "tag": "CF-173.245.58.68:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "173.245.58.49",
+            "address": "173.245.58.68",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -419,12 +419,12 @@
       }
     },
     {
-      "tag": "CF-173.245.59.39:443",
+      "tag": "CF-172.65.185.0:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "173.245.59.39",
+            "address": "172.65.185.0",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -441,12 +441,12 @@
       }
     },
     {
-      "tag": "CF-190.93.247.144:443",
+      "tag": "CF-172.65.50.76:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "190.93.247.144",
+            "address": "172.65.50.76",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -463,12 +463,12 @@
       }
     },
     {
-      "tag": "CF-190.93.245.35:443",
+      "tag": "CF-172.65.44.18:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "190.93.245.35",
+            "address": "172.65.44.18",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -485,12 +485,12 @@
       }
     },
     {
-      "tag": "CF-188.114.97.137:443",
+      "tag": "CF-172.65.231.94:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "188.114.97.137",
+            "address": "172.65.231.94",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -507,12 +507,12 @@
       }
     },
     {
-      "tag": "CF-162.159.235.121:443",
+      "tag": "CF-172.65.230.220:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "162.159.235.121",
+            "address": "172.65.230.220",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -529,12 +529,12 @@
       }
     },
     {
-      "tag": "CF-104.16.150.117:443",
+      "tag": "CF-141.101.113.46:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "104.16.150.117",
+            "address": "141.101.113.46",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -551,12 +551,12 @@
       }
     },
     {
-      "tag": "CF-104.24.249.146:443",
+      "tag": "CF-190.93.244.172:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "104.24.249.146",
+            "address": "190.93.244.172",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -573,12 +573,12 @@
       }
     },
     {
-      "tag": "CF-172.64.154.67:443",
+      "tag": "CF-172.64.48.193:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.64.154.67",
+            "address": "172.64.48.193",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -595,12 +595,12 @@
       }
     },
     {
-      "tag": "CF-172.67.240.232:443",
+      "tag": "CF-172.64.92.184:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.67.240.232",
+            "address": "172.64.92.184",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -617,12 +617,12 @@
       }
     },
     {
-      "tag": "CF-172.67.171.184:443",
+      "tag": "CF-172.64.150.51:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.67.171.184",
+            "address": "172.64.150.51",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -639,12 +639,12 @@
       }
     },
     {
-      "tag": "CF-198.41.208.120:443",
+      "tag": "CF-172.66.155.151:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "198.41.208.120",
+            "address": "172.66.155.151",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -661,12 +661,12 @@
       }
     },
     {
-      "tag": "CF-108.162.194.28:443",
+      "tag": "CF-172.64.149.55:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "108.162.194.28",
+            "address": "172.64.149.55",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -683,12 +683,12 @@
       }
     },
     {
-      "tag": "CF-108.162.195.51:443",
+      "tag": "CF-108.162.196.210:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "108.162.195.51",
+            "address": "108.162.196.210",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -705,12 +705,12 @@
       }
     },
     {
-      "tag": "CF-190.93.245.33:443",
+      "tag": "CF-198.41.214.42:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "190.93.245.33",
+            "address": "198.41.214.42",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -727,12 +727,12 @@
       }
     },
     {
-      "tag": "CF-190.93.245.249:443",
+      "tag": "CF-198.41.206.220:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "190.93.245.249",
+            "address": "198.41.206.220",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -749,12 +749,12 @@
       }
     },
     {
-      "tag": "CF-162.159.133.236:443",
+      "tag": "CF-104.18.106.218:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "162.159.133.236",
+            "address": "104.18.106.218",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -771,12 +771,12 @@
       }
     },
     {
-      "tag": "CF-162.159.140.197:443",
+      "tag": "CF-172.66.147.254:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "162.159.140.197",
+            "address": "172.66.147.254",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -793,12 +793,12 @@
       }
     },
     {
-      "tag": "CF-104.25.137.7:443",
+      "tag": "CF-172.66.43.68:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "104.25.137.7",
+            "address": "172.66.43.68",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -815,12 +815,12 @@
       }
     },
     {
-      "tag": "CF-172.64.88.44:443",
+      "tag": "CF-172.67.137.196:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.64.88.44",
+            "address": "172.67.137.196",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -837,12 +837,12 @@
       }
     },
     {
-      "tag": "CF-172.64.147.78:443",
+      "tag": "CF-172.67.164.135:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.64.147.78",
+            "address": "172.67.164.135",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -859,12 +859,12 @@
       }
     },
     {
-      "tag": "CF-172.64.229.146:443",
+      "tag": "CF-172.67.170.236:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.64.229.146",
+            "address": "172.67.170.236",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -881,12 +881,12 @@
       }
     },
     {
-      "tag": "CF-172.64.229.49:443",
+      "tag": "CF-108.162.192.134:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.64.229.49",
+            "address": "108.162.192.134",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -903,12 +903,12 @@
       }
     },
     {
-      "tag": "CF-172.66.146.148:443",
+      "tag": "CF-198.41.204.184:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.66.146.148",
+            "address": "198.41.204.184",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -925,12 +925,12 @@
       }
     },
     {
-      "tag": "CF-172.66.177.182:443",
+      "tag": "CF-104.24.9.122:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.66.177.182",
+            "address": "104.24.9.122",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -947,12 +947,12 @@
       }
     },
     {
-      "tag": "CF-172.66.144.155:443",
+      "tag": "CF-104.25.107.203:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.66.144.155",
+            "address": "104.25.107.203",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -969,12 +969,12 @@
       }
     },
     {
-      "tag": "CF-172.66.217.23:443",
+      "tag": "CF-104.17.105.162:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.66.217.23",
+            "address": "104.17.105.162",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -991,12 +991,12 @@
       }
     },
     {
-      "tag": "CF-172.66.163.9:443",
+      "tag": "CF-104.17.101.169:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.66.163.9",
+            "address": "104.17.101.169",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -1013,12 +1013,12 @@
       }
     },
     {
-      "tag": "CF-172.65.175.51:443",
+      "tag": "CF-104.17.182.213:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.65.175.51",
+            "address": "104.17.182.213",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -1035,12 +1035,12 @@
       }
     },
     {
-      "tag": "CF-172.65.219.116:443",
+      "tag": "CF-104.17.123.243:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.65.219.116",
+            "address": "104.17.123.243",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -1057,12 +1057,12 @@
       }
     },
     {
-      "tag": "CF-172.65.51.155:443",
+      "tag": "CF-173.245.59.58:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.65.51.155",
+            "address": "173.245.59.58",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -1079,12 +1079,12 @@
       }
     },
     {
-      "tag": "CF-172.65.47.157:443",
+      "tag": "CF-188.114.97.73:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.65.47.157",
+            "address": "188.114.97.73",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
