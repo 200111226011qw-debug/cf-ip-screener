@@ -1,2 +1,1 @@
-104.18.33.63:443#wetest电信SIN | 速度6.46MB/s | 机房DFW | US/Newark | AS13335 Cloudflare, Inc.
-104.18.32.95:443#wetest电信SIN | 速度6.24MB/s | 机房DFW | US/Newark | AS13335 Cloudflare, Inc.
+104.18.41.203:443#wetest电信SIN | 速度19.64MB/s | 机房MSP | US/Newark | AS13335 Cloudflare, Inc.
