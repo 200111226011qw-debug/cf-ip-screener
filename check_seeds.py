@@ -18,7 +18,9 @@ def main() -> int:
     cfg = config.DEFAULT_CONFIG
     results = check_all(cfg["seed_sources"],
                         cfg["seed_check_timeout"],
-                        cfg["seed_check_sample_lines"])
+                        cfg["seed_check_sample_lines"],
+                        retries=cfg["seed_check_retries"],
+                        retry_delay=cfg["seed_check_retry_delay"])
     print(format_report(results))
     return 0 if all(r.status == "alive" for r in results) else 1
 

@@ -255,6 +255,11 @@ DEFAULT_CONFIG = {
          "expected_format": "cidr"},
     ],
     "seed_check_timeout": 15,        # 单源超时（秒）
+    # 瞬时失败（连接 / TLS / 超时 / HTTP 408·425·429·5xx）重试：
+    # 单次网络抖动不再误报 dead（2026-12-27 seed-health #81 曾因两个 raw 源
+    # 瞬时不可达整条日检失败）；404 等永久错误不重试。退避 retry_delay × 2^n。
+    "seed_check_retries": 2,
+    "seed_check_retry_delay": 2.0,   # 退避起步（秒）：2s、4s
     "seed_check_sample_lines": 20,   # 嗅探时看前多少行
 
     # ========== 反检测与抓取行为（10-14 升级清单） ==========

@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased — 种子源健康检查：瞬时失败退避重试 + 失败原因可诊断
+
+- **瞬时失败重试**：`check_source` 对连接 / TLS / 超时 / HTTP 408·425·429·5xx
+  按 `seed_check_retry_delay × 2^n` 退避重试（新增配置 `seed_check_retries`
+  默认 2、`seed_check_retry_delay` 默认 2.0s）；404 等永久错误不重试。
+  全部尝试失败才判 `dead`，重试后恢复标「重试 N 次后成功」——2026-12-27
+  seed-health #81 两个 raw 源瞬时不可达导致整条日检 failure，单次抖动不再误报。
+- **失败原因可诊断**：`_fetch_head` 之前把所有异常吞成「请求失败或超时」，
+  现在 detail 带具体原因与尝试次数（如 `请求失败或超时（已试 3 次：HTTP 429）`、
+  `请求失败或超时（HTTP 404）`），能区分上游改路径与网络抖动。
+
 ## v2.5.0 — 离线 IP 画像（MMDB）+ EIV 受限子池淘汰 + 产出缩水告警
 
 借鉴 [goip](https://github.com/hezhizheng/goip) 与
