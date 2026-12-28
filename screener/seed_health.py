@@ -7,7 +7,7 @@
 形态：
   - _fetch_head：拉取源前若干字节（探活，不拉全文）
   - _sniff_format：嗅探前 N 行格式是否符合 expected_format
-  - check_source / check_all：单源 / 全量检查
+  - check_source / check_all：单源 / 全量检查（瞬时失败指数退避重试）
   - format_report：生成人类可读 + 可归档的报告
 
 CLI 入口：项目根目录 `python check_seeds.py`。
@@ -20,7 +20,7 @@ import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass
-from typing import List, Optional
+from typing import List
 
 # IP:端口（IPv4 与 [IPv6]:port 两种形态）
 IP_PORT_RE = re.compile(
