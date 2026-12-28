@@ -1,1 +1,1 @@
-104.16.42.7:443#wetest联通LAX | 速度6.42MB/s | 机房DFW | US/Newark | AS13335 Cloudflare, Inc.
+104.17.158.106:443#wetest联通SJC | 速度55.45MB/s | 机房ORD | US/Newark | AS13335 Cloudflare, Inc.
