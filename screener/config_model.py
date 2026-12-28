@@ -97,6 +97,8 @@ class AppConfig(DictCompatMixin, BaseModel):
     # 种子源健康检查
     seed_sources: list[SeedSourceItem] = Field(default_factory=list)
     seed_check_timeout: int = Field(15, ge=1)
+    seed_check_retries: int = Field(2, ge=0)
+    seed_check_retry_delay: float = Field(2.0, ge=0)
     seed_check_sample_lines: int = Field(20, ge=1)
 
     # 反检测
