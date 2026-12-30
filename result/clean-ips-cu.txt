@@ -1,1 +1,1 @@
-104.17.158.106:443#wetest联通SJC | 速度55.45MB/s | 机房ORD | US/Newark | AS13335 Cloudflare, Inc.
+104.17.156.27:443#联通 | 速度14.3MB/s | 机房MSP | US/Newark | AS13335 Cloudflare, Inc.
